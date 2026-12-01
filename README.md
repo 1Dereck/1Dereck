@@ -1,32 +1,24 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,55:0f172a,100:059669&height=200&section=header&text=Dereck%20Felipe%20Maciel%20Pereira&fontSize=34&fontColor=f8fafc&desc=Back-End%20%26%20Full-Stack%20Engineer%20%C2%B7%20PHP%20%26%20Laravel%20Ecosystem&descSize=16&fontAlignY=40&descAlignY=66&animation=fadeIn" alt="Dereck Felipe Maciel Pereira — Back-End & Full-Stack Engineer" />
-
-  <br />
-
-  <a href="https://dereck-dev.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio_Web-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio Web" />
-  </a>
-  <a href="https://dereck-dev.vercel.app/cv" target="_blank">
-    <img src="https://img.shields.io/badge/Curr%C3%ADculo_A4%2FPDF-0F172A?style=for-the-badge&logo=readthedocs&logoColor=34D399" alt="Currículo A4 / PDF" />
-  </a>
-  <a href="https://www.linkedin.com/in/dereck-maciel/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:1dereck.dev@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-1E293B?style=for-the-badge&logo=gmail&logoColor=34D399" alt="E-mail" />
-  </a>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:059669&height=210&section=header&text=Dereck%20Felipe%20Maciel%20Pereira&fontSize=34&fontColor=f8fafc&desc=Software%20Engineer%20-%20PHP%208.5%20%E2%80%A2%20Laravel%2013%20%E2%80%A2%20Docker%20%E2%80%A2%20AWS&descSize=16&fontAlignY=38&descAlignY=62&animation=fadeIn" alt="Dereck Felipe Maciel Pereira" />
 </div>
+
+<p align="center">
+  <a href="https://dereck-dev.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portf%C3%B3lio_Web-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio Web" /></a>&nbsp;
+  <a href="https://dereck-dev.vercel.app/cv" target="_blank"><img src="https://img.shields.io/badge/Curr%C3%ADculo_A4%2FPDF-0F172A?style=for-the-badge&logo=readthedocs&logoColor=34D399" alt="Currículo A4 / PDF" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/dereck-maciel/" target="_blank"><img src="https://img.shields.io/badge/in-LinkedIn-0A66C2?style=for-the-badge&labelColor=004182" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:1dereck.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-1E293B?style=for-the-badge&logo=gmail&logoColor=34D399" alt="E-mail" /></a>
+</p>
 
 <br />
 
 <p align="center">
   <strong>Construo sistemas web de alta confiabilidade do zero e modernizo arquiteturas legadas críticas.</strong><br />
-  Engenharia de software no ecossistema <strong>PHP 8.5 / Laravel 13</strong> com foco em integridade de dados, tipagem estrita (<code>strict_types=1</code>), análise estática nível 8, testes automatizados e conformidade <strong>LGPD</strong>.
+  Engenharia no ecossistema <strong>PHP 8.5 / Laravel 13</strong> com foco em integridade de dados, tipagem estrita (<code>strict_types=1</code>), análise estática nível 8, testes automatizados e conformidade <strong>LGPD</strong>.
 </p>
 
 <p align="center">
-  🏛️ <strong>Setor Público:</strong> Engenharia de sistemas e reengenharia de legado na <strong>DTI — Prefeitura Municipal de Fazenda Rio Grande (PR)</strong>.<br />
-  ☁️ <strong>Comercial & SaaS:</strong> Produto SaaS em contrato recorrente ativo rodando <strong>100% Docker em Amazon Linux (AWS)</strong> com <strong>FrankenPHP + Caddy</strong>.
+  🏛️ <strong>Setor Público:</strong> Engenharia de sistemas e legado na <strong>DTI — Prefeitura de Fazenda Rio Grande (PR)</strong><br />
+  ☁️ <strong>Comercial &amp; SaaS:</strong> Produto SaaS ativo em <strong>Amazon Linux (AWS) · 100% Docker · FrankenPHP &amp; Caddy</strong>
 </p>
 
 ---
@@ -87,5 +79,5 @@ $ frankenphp run --worker         # ✓ HTTP/3 READY — Octane Worker Mode + Ca
 - **Idiomas:** Português (Nativo) · Inglês Técnico *(documentação oficial, RFCs e código-fonte)*
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,55:0f172a,100:020617&height=100&section=footer" alt="Footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,100:0f172a&height=100&section=footer" alt="Footer" />
 </div>
