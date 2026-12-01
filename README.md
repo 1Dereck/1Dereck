@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://dereck-dev.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portf%C3%B3lio_Web-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio Web" /></a>&nbsp;
-  <a href="https://dereck-dev.vercel.app/cv" target="_blank"><img src="https://img.shields.io/badge/Curr%C3%ADculo_A4%2FPDF-0F172A?style=for-the-badge&logo=readthedocs&logoColor=34D399" alt="Currículo A4 / PDF" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/dereck-maciel/" target="_blank"><img src="https://img.shields.io/badge/in-LinkedIn-0A66C2?style=for-the-badge&labelColor=004182" alt="LinkedIn" /></a>&nbsp;
   <a href="mailto:1dereck.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-1E293B?style=for-the-badge&logo=gmail&logoColor=34D399" alt="E-mail" /></a>
 </p>
